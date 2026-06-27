@@ -1,0 +1,62 @@
+[
+  {
+    "question": "Is there a deadline for claiming the remote work stipend?",
+    "answer": "Yes, you must submit it within the first 30 days of joining.",
+    "id": "learned-faq-1773476324139",
+    "timestamp": "2026-03-14T08:18:44.139Z"
+  },
+  {
+    "question": "What are the first steps or tasks I should complete as a new intern?",
+    "answer": "Your first crucial step is to complete the technical environment setup. This involves installing Node.js v20+ (using `nvm`), installing Git, and ensuring you have access to our core GitHub repositories. You can find detailed instructions in our internal `setup_guides.md`.",
+    "id": "learned-faq-1773572870896",
+    "timestamp": "2026-03-15T11:07:50.898Z"
+  },
+  {
+    "question": "What are the next steps or how do I progress after completing the initial onboarding tasks (environment setup, code review, submitting a first PR)?",
+    "answer": "Upon successfully completing initial onboarding tasks such as technical environment setup, cloning repositories, running the API server, reviewing architecture and documentation, and submitting your first Pull Request, you are considered ready to level up to Level 2. Your next challenges will focus on deeper integration and initial contributions to live services.",
+    "id": "learned-faq-1773572978216",
+    "timestamp": "2026-03-15T11:09:38.217Z"
+  },
+  {
+    "question": "What Slack channel do I join for tech support?",
+    "answer": "For tech support issues, especially if you're encountering problems like VPN troubleshooting, you should post in the `#it-support` channel. This is the designated channel for technical assistance.",
+    "id": "learned-faq-1773584386415",
+    "timestamp": "2026-03-15T14:19:46.419Z"
+  },
+  {
+    "question": "What are my next steps after completing the initial orientation module?",
+    "answer": "As a Backend Intern (Node.js), your first week goals typically involve understanding our git workflow and getting your local development environment set up. Your current checklist includes reviewing company security & privacy policies and configuring your local workstation and VPN access. It is recommended to review the company security & privacy policies next.",
+    "id": "learned-faq-1773588854244",
+    "timestamp": "2026-03-15T15:34:14.246Z"
+  },
+  {
+    "question": "I've installed Node.js; what else do I need to do for the development environment setup?",
+    "answer": "You should use Node Version Manager (nvm) to install Node.js (specifically version 20 LTS), and configure your preferred Integrated Development Environment (IDE) with relevant extensions or settings for Node.js development.",
+    "id": "learned-faq-1773590989537",
+    "timestamp": "2026-03-15T16:09:49.538Z"
+  },
+  {
+    "question": "When setting up Node.js, is simply installing it sufficient, or are there specific tools and configurations required?",
+    "answer": "It's recommended to use `nvm` (Node Version Manager) to install Node.js 20 LTS for version management and to configure your preferred Integrated Development Environment (IDE) with relevant extensions and settings for Node.js development.",
+    "id": "learned-faq-1773591008937",
+    "timestamp": "2026-03-15T16:10:08.937Z"
+  },
+  {
+    "question": "What is the recommended way to install Node.js and set up the development environment?",
+    "answer": "It is recommended to use Node Version Manager (`nvm`) to install and manage Node.js versions. Specifically, install Node 20 LTS using `nvm install 20 && nvm use 20`. Additionally, configure your preferred Integrated Development Environment (IDE) with any relevant extensions or settings for Node.js development.",
+    "id": "learned-faq-1773591027568",
+    "timestamp": "2026-03-15T16:10:27.570Z"
+  },
+  {
+    "question": "What are the specific requirements for installing Node.js and configuring the IDE as part of the development environment setup?",
+    "answer": "For development environment setup, it's crucial to use Node Version Manager (`nvm`) to install and manage Node.js (specifically version 20 LTS). The recommended steps are: install `nvm`, then run `nvm install 20 && nvm use 20`. Additionally, you need to configure your preferred Integrated Development Environment (IDE) by installing any relevant extensions or settings for Node.js development.",
+    "id": "learned-faq-1773591051248",
+    "timestamp": "2026-03-15T16:10:51.249Z"
+  },
+  {
+    "question": "After installing Node.js, what other steps are recommended to fully set up my development environment?",
+    "answer": "It's recommended to use Node Version Manager (nvm) to install and manage Node.js versions (e.g., `nvm install 20 && nvm use 20`). Additionally, ensure your preferred Integrated Development Environment (IDE) is configured with relevant extensions or settings for Node.js development.",
+    "id": "learned-faq-1773591084920",
+    "timestamp": "2026-03-15T16:11:24.925Z"
+  }
+]

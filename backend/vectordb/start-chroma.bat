@@ -1,0 +1,13 @@
+@echo off
+echo Starting ChromaDB using an isolated virtual environment...
+if not exist .venv (
+  echo Creating virtual environment...
+  python -m venv .venv
+  call .\.venv\Scripts\activate.bat
+  echo Installing dependencies...
+  pip install chromadb
+) else (
+  call .\.venv\Scripts\activate.bat
+)
+echo Starting ChromaDB server on port 8000...
+chroma run --host localhost --port 8000 --path ./chroma_data
