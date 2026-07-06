@@ -21,7 +21,7 @@ const ProtectedRoute = ({ children }) => {
 
 const AnimatedRoutes = () => {
   const location = useLocation();
-  const showNav = location.pathname !== '/login';
+  const showNav = location.pathname !== '/login' && location.pathname !== '/';
 
   return (
     <>

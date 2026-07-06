@@ -64,15 +64,7 @@ const Landing = () => {
       </div>
 
       <div className="relative z-10 max-w-5xl w-full text-center flex flex-col items-center">
-        <motion.div
-           initial={{ opacity: 0, scale: 0.9 }}
-           animate={{ opacity: 1, scale: 1 }}
-           transition={{ duration: 1 }}
-           className="mb-8 p-3 rounded-2xl bg-white/40 dark:bg-white/5 border border-slate-200 dark:border-white/10 backdrop-blur-md flex items-center gap-2 shadow-sm"
-        >
-          <div className="w-2 h-2 rounded-full bg-nex-cyan animate-ping" />
-          <span className="text-[10px] font-black uppercase tracking-[0.3em] text-slate-500 dark:text-white/50">Next-Gen Sentient Intelligence v2.0</span>
-        </motion.div>
+
 
         {/* Main Heading */}
         <motion.h1 
@@ -81,7 +73,7 @@ const Landing = () => {
           transition={{ duration: 0.8, ease: [0.16, 1, 0.3, 1] }}
           className="font-['Syne'] text-7xl md:text-9xl font-extrabold text-slate-900 dark:text-white tracking-tighter mb-8 leading-[0.9]"
         >
-          Meet <span className="text-nex-cyan drop-shadow-[0_0_30px_rgba(0,212,255,0.3)]">NEX.</span>
+          <span className="text-nex-cyan drop-shadow-[0_0_30px_rgba(0,212,255,0.3)]">NEX.</span>
         </motion.h1>
 
         {/* Subtitles */}
@@ -92,10 +84,10 @@ const Landing = () => {
           className="max-w-2xl mx-auto space-y-6 mb-16"
         >
           <h2 className="text-xl md:text-3xl font-bold text-slate-700 dark:text-white/80 leading-relaxed">
-            The World's First <span className="text-purple-600 dark:text-purple-400">Emotionally Aware</span> Developer Onboarding Intelligence.
+            An Advanced, <span className="text-purple-600 dark:text-purple-400">Context-Aware</span> Platform for Engineering Onboarding.
           </h2>
           <p className="text-slate-500 dark:text-white/40 text-lg font-medium tracking-wide">
-            Stop onboarding. Start Integrating. NEX adapts to your engineers' technical depth and emotional state in real-time.
+            Facilitating seamless integration. NEX dynamically adapts to each engineer's technical proficiency and cognitive load in real-time.
           </p>
         </motion.div>
 
